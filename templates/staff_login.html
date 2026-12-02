@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Staff Login | Smart Quiz Management System{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center py-4">
+  <div class="col-md-6 col-lg-5">
+    <div class="card-edu overflow-hidden">
+      <div class="p-4 text-white text-center" style="background: linear-gradient(135deg, #0a1931 0%, #173666 100%);">
+        <i class="bi bi-shield-lock-fill fs-1 text-info mb-2 d-block"></i>
+        <h4 class="fw-bold mb-1">Staff Portal Login</h4>
+        <p class="small opacity-75 mb-0">Authorized Staff Access Only</p>
+      </div>
+      <div class="p-4 p-md-5">
+        <form method="POST" action="{{ url_for('staff_login', next=request.args.get('next', '')) }}">
+          <div class="mb-3">
+            <label for="username" class="form-label fw-semibold">Staff Username</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light"><i class="bi bi-person-fill text-primary-emphasis"></i></span>
+              <input
+                type="text"
+                class="form-control"
+                id="username"
+                name="username"
+                placeholder="Enter username"
+                value="{{ username }}"
+                required
+                autofocus
+              />
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <label for="password" class="form-label fw-semibold">Password</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light"><i class="bi bi-key-fill text-primary-emphasis"></i></span>
+              <input
+                type="password"
+                class="form-control"
+                id="password"
+                name="password"
+                placeholder="Enter password"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="d-grid gap-2">
+            <button type="submit" class="btn btn-navy btn-lg">
+              <i class="bi bi-box-arrow-in-right me-1"></i>Sign In to Dashboard
+            </button>
+            <a href="{{ url_for('index') }}" class="btn btn-light-blue">Back to Home</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

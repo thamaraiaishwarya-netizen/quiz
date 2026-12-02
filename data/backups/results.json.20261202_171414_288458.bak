@@ -1,0 +1,473 @@
+[
+  {
+    "attempt_id": "QUIZ20260002",
+    "student_id": "STUDENT001",
+    "student_name": "Aishwarya Thamarai",
+    "staff_name": "Kaviya",
+    "domain": "Python Basic",
+    "total_questions": 50,
+    "correct_answers": 8,
+    "wrong_answers": 42,
+    "total_marks": 50,
+    "obtained_marks": 8,
+    "percentage": 16,
+    "status": "Fail",
+    "date": "2026-12-02",
+    "quiz_datetime": "2026-12-02 17:00",
+    "submitted_at": "2026-12-02 17:02:46",
+    "time_taken_seconds": 124,
+    "auto_submitted": false,
+    "breakdown": [
+      {
+        "id": "PY001",
+        "question": "Which keyword is used to define a function in Python?",
+        "selected_answer": "def",
+        "correct_answer": "def",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY002",
+        "question": "What is the output of len([10, 20, 30, 40])?",
+        "selected_answer": "3",
+        "correct_answer": "4",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY003",
+        "question": "Which Python data type is immutable?",
+        "selected_answer": "list",
+        "correct_answer": "tuple",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY004",
+        "question": "What does the 'break' statement do inside a loop?",
+        "selected_answer": "Skips the current iteration",
+        "correct_answer": "Terminates the loop immediately",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY005",
+        "question": "Which built-in function returns the data type of an object?",
+        "selected_answer": "typeof()",
+        "correct_answer": "type()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY006",
+        "question": "How do you start a single-line comment in Python?",
+        "selected_answer": "#",
+        "correct_answer": "#",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY007",
+        "question": "What is the result of 2 ** 3 in Python?",
+        "selected_answer": "8",
+        "correct_answer": "8",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY008",
+        "question": "Which method adds a single element to the end of a list?",
+        "selected_answer": "append()",
+        "correct_answer": "append()",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY009",
+        "question": "Which block handles exceptions raised in a try block?",
+        "selected_answer": "except",
+        "correct_answer": "except",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY010",
+        "question": "Which module in Python's standard library is used for JSON parsing?",
+        "selected_answer": "json",
+        "correct_answer": "json",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY011",
+        "question": "What is the output of type(3.14)?",
+        "selected_answer": "<class 'float'>",
+        "correct_answer": "<class 'float'>",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY012",
+        "question": "Which keyword is used to check a conditional branch after an 'if' statement?",
+        "selected_answer": "elif",
+        "correct_answer": "elif",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY013",
+        "question": "What is the output of 10 // 3 in Python?",
+        "selected_answer": "3.33",
+        "correct_answer": "3",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY014",
+        "question": "What is the output of 10 % 3 in Python?",
+        "selected_answer": "0",
+        "correct_answer": "1",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY015",
+        "question": "What does the 'continue' statement do inside a loop?",
+        "selected_answer": "Exits the entire program",
+        "correct_answer": "Skips the rest of the current iteration and moves to the next iteration",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY016",
+        "question": "How are code blocks grouped in Python?",
+        "selected_answer": "Curly braces {}",
+        "correct_answer": "Indentation (whitespace)",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY017",
+        "question": "Which built-in function reads user input from the console as a string?",
+        "selected_answer": "scan()",
+        "correct_answer": "input()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY018",
+        "question": "What is the output of bool(0)?",
+        "selected_answer": "0",
+        "correct_answer": "False",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY019",
+        "question": "What is the output of bool('') (empty string)?",
+        "selected_answer": "None",
+        "correct_answer": "False",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY020",
+        "question": "Which method removes and returns the last element of a list by default?",
+        "selected_answer": "discard()",
+        "correct_answer": "pop()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY021",
+        "question": "Which method removes the first matching value from a list?",
+        "selected_answer": "del_item()",
+        "correct_answer": "remove()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY022",
+        "question": "How do you access the first character of a string s?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "s[0]",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY023",
+        "question": "How do you access the last element of a non-empty list nums?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "nums[-1]",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY024",
+        "question": "What is the output of 'Py' + 'thon'?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "Python",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY025",
+        "question": "What is the output of 'ha' * 3?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "hahaha",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY026",
+        "question": "Which string method converts all characters to lowercase?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "lower()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY027",
+        "question": "Which string method removes leading and trailing whitespace?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "strip()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY028",
+        "question": "Which string method splits a string into a list using a separator?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "split()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY029",
+        "question": "Which string method joins elements of an iterable with a separator string?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "join()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY030",
+        "question": "Which data structure stores unique unordered elements in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "set",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY031",
+        "question": "Which data structure stores key-value pairs in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "dict",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY032",
+        "question": "How do you safely get a value for key 'age' from dictionary d without raising KeyError?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "d.get('age')",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY033",
+        "question": "Which dictionary method returns all keys of dictionary d?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "d.keys()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY034",
+        "question": "Which dictionary method returns key-value pairs as tuples?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "d.items()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY035",
+        "question": "What does the range(5) function generate?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "Numbers from 0 to 4",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY036",
+        "question": "What does range(2, 8, 2) produce?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "2, 4, 6",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY037",
+        "question": "Which keyword returns a value from a function?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "return",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY038",
+        "question": "What value does a function return if it has no return statement?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "None",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY039",
+        "question": "Which operator checks value equality in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "==",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY040",
+        "question": "Which operator checks logical AND in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "and",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY041",
+        "question": "Which operator checks logical OR in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "or",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY042",
+        "question": "Which operator negates a boolean expression in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "not",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY043",
+        "question": "Which operator tests whether a value is present in a sequence or collection?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "in",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY044",
+        "question": "What does the built-in function int('25') return?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "25 (integer)",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY045",
+        "question": "What does the built-in function sorted([3, 1, 2]) return?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "[1, 2, 3]",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY046",
+        "question": "What does the built-in function max([4, 9, 1, 7]) return?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "9",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY047",
+        "question": "What does the built-in function sum([1, 2, 3, 4]) return?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "10",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY048",
+        "question": "Which keyword is used to import a module in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "import",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY049",
+        "question": "Which statement opens a file safely so it closes automatically after the block?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "with open('data.txt', 'r') as f:",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY050",
+        "question": "What is the output of [x * 2 for x in [1, 2, 3]]?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "[2, 4, 6]",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      }
+    ]
+  }
+]

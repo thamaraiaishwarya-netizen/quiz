@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% block title %}Student Registration | Smart Quiz Management System{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-8 col-xl-7">
+    <div class="card-edu overflow-hidden">
+      <div class="card-edu-header d-flex justify-content-between align-items-center">
+        <span><i class="bi bi-person-plus-fill me-2"></i>Student Quiz Registration</span>
+        <span class="badge bg-primary">{{ duration_minutes }} Mins Timed Quiz</span>
+      </div>
+      <div class="p-4 p-md-5">
+        <p class="text-secondary small mb-4">
+          Complete all required fields below. A unique Attempt ID will be generated automatically
+          on the server when you start your quiz.
+        </p>
+
+        <form id="registrationForm" method="POST" action="{{ url_for('register') }}" novalidate>
+          <input type="hidden" name="form_token" value="{{ form_token }}" />
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="student_name" class="form-label fw-semibold">
+                Student Name <span class="text-danger">*</span>
+              </label>
+              <input
+                type="text"
+                class="form-control"
+                id="student_name"
+                name="student_name"
+                placeholder="e.g., Arun Kumar"
+                value="{{ form_data.get('student_name', '') }}"
+                minlength="2"
+                maxlength="80"
+                required
+              />
+              <div class="invalid-feedback">Please enter your full name (2-80 characters).</div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="student_id" class="form-label fw-semibold">
+                Student ID <span class="text-danger">*</span>
+              </label>
+              <input
+                type="text"
+                class="form-control text-uppercase"
+                id="student_id"
+                name="student_id"
+                placeholder="e.g., STU001"
+                value="{{ form_data.get('student_id', '') }}"
+                pattern="[A-Za-z0-9_-]{2,32}"
+                required
+              />
+              <div class="invalid-feedback">Use 2-32 letters, numbers, '-' or '_'.</div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="staff_name" class="form-label fw-semibold">
+                Staff Name <span class="text-danger">*</span>
+              </label>
+              <input
+                type="text"
+                class="form-control"
+                id="staff_name"
+                name="staff_name"
+                list="staffOptions"
+                placeholder="Select or enter staff name"
+                value="{{ form_data.get('staff_name', '') }}"
+                minlength="2"
+                maxlength="60"
+                required
+              />
+              <datalist id="staffOptions">
+                {% for sname in staff_names %}
+                <option value="{{ sname }}"></option>
+                {% endfor %}
+              </datalist>
+              <div class="form-text">Registered staff: {{ staff_names | join(', ') }}</div>
+              <div class="invalid-feedback">Please specify the invigilating staff name.</div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="domain" class="form-label fw-semibold">
+                Domain Selection <span class="text-danger">*</span>
+              </label>
+              <select class="form-select" id="domain" name="domain" required>
+                <option value="">-- Choose Quiz Domain --</option>
+                {% for dom in domains %}
+                <option
+                  value="{{ dom }}"
+                  {% if form_data.get('domain') == dom %}selected{% endif %}
+                >
+                  {{ dom }} ({{ questions_meta.get(dom, 0) }} Questions)
+                </option>
+                {% endfor %}
+              </select>
+              <div class="invalid-feedback">Please select a quiz domain.</div>
+            </div>
+
+            <div class="col-12">
+              <label for="date_time" class="form-label fw-semibold">
+                Date and Time <span class="text-danger">*</span>
+              </label>
+              <input
+                type="datetime-local"
+                class="form-control"
+                id="date_time"
+                name="date_time"
+                value="{{ form_data.get('date_time', default_datetime) }}"
+                required
+              />
+              <div class="invalid-feedback">Please choose the quiz date and time.</div>
+            </div>
+          </div>
+
+          <div class="alert alert-light border mt-4 mb-4 small">
+            <div class="fw-semibold text-primary-emphasis mb-1">
+              <i class="bi bi-info-circle me-1"></i>Before you start:
+            </div>
+            <ul class="mb-0 ps-3 text-secondary">
+              <li>Each domain contains multiple-choice questions with 4 options and 1 correct answer.</li>
+              <li>The timer starts immediately and auto-submits your answers when it reaches 00:00.</li>
+              <li>Do not refresh or duplicate submissions; each Attempt ID can be submitted only once.</li>
+            </ul>
+          </div>
+
+          <div class="d-grid d-sm-flex justify-content-sm-end gap-2">
+            <a href="{{ url_for('index') }}" class="btn btn-light-blue px-4">Cancel</a>
+            <button type="submit" id="startQuizBtn" class="btn btn-navy btn-lg px-4">
+              <i class="bi bi-play-fill me-1"></i>Start Quiz
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

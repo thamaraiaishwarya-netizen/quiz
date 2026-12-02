@@ -1,0 +1,1410 @@
+{
+  "AutoCAD": [
+    {
+      "id": "AC001",
+      "question": "Which command creates a straight line segment in AutoCAD?",
+      "options": ["PLINE", "LINE", "XLINE", "RAY"],
+      "correct_answer": "LINE",
+      "marks": 1
+    },
+    {
+      "id": "AC002",
+      "question": "Which keyboard shortcut toggles Object Snap (OSNAP) in AutoCAD?",
+      "options": ["F2", "F3", "F7", "F8"],
+      "correct_answer": "F3",
+      "marks": 1
+    },
+    {
+      "id": "AC003",
+      "question": "What does the OFFSET command do?",
+      "options": ["Rotates objects around a base point", "Creates concentric circles, parallel lines, and parallel curves", "Trims intersecting geometry", "Mirrors selected entities across an axis"],
+      "correct_answer": "Creates concentric circles, parallel lines, and parallel curves",
+      "marks": 1
+    },
+    {
+      "id": "AC004",
+      "question": "Which keyboard key toggles Ortho mode to restrict cursor movement to horizontal and vertical axes?",
+      "options": ["F5", "F6", "F8", "F9"],
+      "correct_answer": "F8",
+      "marks": 1
+    },
+    {
+      "id": "AC005",
+      "question": "What is the default file extension for a standard AutoCAD drawing file?",
+      "options": [".dxf", ".dwg", ".dwt", ".bak"],
+      "correct_answer": ".dwg",
+      "marks": 1
+    },
+    {
+      "id": "AC006",
+      "question": "Which command trims objects to meet the edges of other objects?",
+      "options": ["EXTEND", "TRIM", "FILLET", "CHAMFER"],
+      "correct_answer": "TRIM",
+      "marks": 1
+    },
+    {
+      "id": "AC007",
+      "question": "Which command rounds and fillets the edges of two 2D objects with a specified radius?",
+      "options": ["FILLET", "CHAMFER", "BLEND", "STRETCH"],
+      "correct_answer": "FILLET",
+      "marks": 1
+    },
+    {
+      "id": "AC008",
+      "question": "What does the PURGE command accomplish in a drawing?",
+      "options": ["Locks all layers simultaneously", "Removes unused named objects such as unreferenced layers and blocks", "Converts 2D polylines into 3D solids", "Exports the drawing to PDF"],
+      "correct_answer": "Removes unused named objects such as unreferenced layers and blocks",
+      "marks": 1
+    },
+    {
+      "id": "AC009",
+      "question": "Which command creates multiple copies of objects arranged in a row, column, or circular pattern?",
+      "options": ["ARRAY", "MIRROR", "SCALE", "MOVE"],
+      "correct_answer": "ARRAY",
+      "marks": 1
+    },
+    {
+      "id": "AC010",
+      "question": "What does the XREF command allow you to do?",
+      "options": ["Attach an external drawing file as a reference", "Explode a block into individual lines", "Create a layout viewport", "Measure area between points"],
+      "correct_answer": "Attach an external drawing file as a reference",
+      "marks": 1
+    },
+    {
+      "id": "AC011",
+      "question": "Which command creates a reusable named group of objects within a drawing?",
+      "options": ["GROUP", "BLOCK", "LAYER", "HATCH"],
+      "correct_answer": "BLOCK",
+      "marks": 1
+    },
+    {
+      "id": "AC012",
+      "question": "What is the purpose of Polar Tracking in AutoCAD?",
+      "options": ["Displays cursor movement along specified angular increments", "Hides grid lines in model space", "Automatically saves backup copies", "Converts text into multiline text"],
+      "correct_answer": "Displays cursor movement along specified angular increments",
+      "marks": 1
+    },
+    {
+      "id": "AC013",
+      "question": "Which command fills an enclosed area or selected objects with a hatch pattern or solid fill?",
+      "options": ["BOUNDARY", "HATCH", "REGION", "DONUT"],
+      "correct_answer": "HATCH",
+      "marks": 1
+    },
+    {
+      "id": "AC014",
+      "question": "Which command creates a chamfer (beveled corner) between two lines?",
+      "options": ["CHAMFER", "FILLET", "STRETCH", "JOIN"],
+      "correct_answer": "CHAMFER",
+      "marks": 1
+    },
+    {
+      "id": "AC015",
+      "question": "Which command breaks a compound object such as a block or polyline into its component objects?",
+      "options": ["EXPLODE", "GROUP", "ALIGN", "DIVIDE"],
+      "correct_answer": "EXPLODE",
+      "marks": 1
+    },
+    {
+      "id": "AC016",
+      "question": "What does the ZOOM command with the 'E' (Extents) option do?",
+      "options": ["Zooms to the drawing limits", "Zooms to display the bounding box of all visible objects", "Zooms out to 50%", "Resets view to isometric"],
+      "correct_answer": "Zooms to display the bounding box of all visible objects",
+      "marks": 1
+    },
+    {
+      "id": "AC017",
+      "question": "Which file extension represents an AutoCAD drawing template file?",
+      "options": [".dwt", ".dwg", ".dxf", ".sv$"],
+      "correct_answer": ".dwt",
+      "marks": 1
+    },
+    {
+      "id": "AC018",
+      "question": "Which command creates a connected sequence of line and arc segments treated as a single object?",
+      "options": ["PLINE", "MLINE", "SPLINE", "XLINE"],
+      "correct_answer": "PLINE",
+      "marks": 1
+    },
+    {
+      "id": "AC019",
+      "question": "What does the MIRROR command do?",
+      "options": ["Flips objects across a specified mirror line", "Rotates objects by 180 degrees around the origin", "Scales objects symmetrically", "Aligns text to a baseline"],
+      "correct_answer": "Flips objects across a specified mirror line",
+      "marks": 1
+    },
+    {
+      "id": "AC020",
+      "question": "Which command extends objects to meet the edges of other objects?",
+      "options": ["EXTEND", "TRIM", "STRETCH", "LENGTHEN"],
+      "correct_answer": "EXTEND",
+      "marks": 1
+    },
+    {
+      "id": "AC021",
+      "question": "What does the LAYER command open?",
+      "options": ["Layer Properties Manager", "Text Style Editor", "Plotter Configuration", "Block Editor"],
+      "correct_answer": "Layer Properties Manager",
+      "marks": 1
+    },
+    {
+      "id": "AC022",
+      "question": "Which command creates a circle using center point and radius by default?",
+      "options": ["CIRCLE", "ARC", "ELLIPSE", "DONUT"],
+      "correct_answer": "CIRCLE",
+      "marks": 1
+    },
+    {
+      "id": "AC023",
+      "question": "What does the MATCHPROP (MA) command do?",
+      "options": ["Applies properties of a selected source object to other objects", "Matches two drawings side by side", "Aligns dimension text", "Checks for duplicate geometry"],
+      "correct_answer": "Applies properties of a selected source object to other objects",
+      "marks": 1
+    },
+    {
+      "id": "AC024",
+      "question": "Which command removes duplicate or overlapping lines, arcs, and polylines?",
+      "options": ["OVERKILL", "PURGE", "AUDIT", "RECOVER"],
+      "correct_answer": "OVERKILL",
+      "marks": 1
+    },
+    {
+      "id": "AC025",
+      "question": "Which command checks a drawing for errors and fixes them if possible?",
+      "options": ["AUDIT", "PURGE", "REGEN", "SCALELISTEDIT"],
+      "correct_answer": "AUDIT",
+      "marks": 1
+    },
+    {
+      "id": "AC026",
+      "question": "What does REGEN (RE) do in AutoCAD?",
+      "options": ["Regenerates the entire drawing and recomputes screen coordinates", "Saves a backup copy", "Exports layer states", "Resets UCS to World"],
+      "correct_answer": "Regenerates the entire drawing and recomputes screen coordinates",
+      "marks": 1
+    },
+    {
+      "id": "AC027",
+      "question": "Which command creates a linear dimension aligned horizontally or vertically?",
+      "options": ["DIMLINEAR", "DIMALIGNED", "DIMANGULAR", "DIMRADIUS"],
+      "correct_answer": "DIMLINEAR",
+      "marks": 1
+    },
+    {
+      "id": "AC028",
+      "question": "Which command creates a dimension parallel to the selected object's origin points?",
+      "options": ["DIMALIGNED", "DIMLINEAR", "DIMORDINATE", "DIMJOGGED"],
+      "correct_answer": "DIMALIGNED",
+      "marks": 1
+    },
+    {
+      "id": "AC029",
+      "question": "What does the SCALE command require after selecting objects?",
+      "options": ["A base point and a scale factor or reference", "A cutting edge", "A mirror axis", "A hatch boundary"],
+      "correct_answer": "A base point and a scale factor or reference",
+      "marks": 1
+    },
+    {
+      "id": "AC030",
+      "question": "Which command rotates selected objects around a base point?",
+      "options": ["ROTATE", "MOVE", "ALIGN", "ARRAY"],
+      "correct_answer": "ROTATE",
+      "marks": 1
+    },
+    {
+      "id": "AC031",
+      "question": "What does the STRETCH command allow you to do when using a crossing window?",
+      "options": ["Move vertices or endpoints crossing the window while keeping non-crossing geometry fixed", "Scale all objects uniformly", "Convert splines to polylines", "Break lines into equal segments"],
+      "correct_answer": "Move vertices or endpoints crossing the window while keeping non-crossing geometry fixed",
+      "marks": 1
+    },
+    {
+      "id": "AC032",
+      "question": "Which command creates a smooth curve passing through or near specified points?",
+      "options": ["SPLINE", "PLINE", "RAY", "XLINE"],
+      "correct_answer": "SPLINE",
+      "marks": 1
+    },
+    {
+      "id": "AC033",
+      "question": "What is an infinite line passing through two points called in AutoCAD?",
+      "options": ["XLINE (Construction line)", "RAY", "PLINE", "MTEXT"],
+      "correct_answer": "XLINE (Construction line)",
+      "marks": 1
+    },
+    {
+      "id": "AC034",
+      "question": "What is a line that starts at a point and extends infinitely in one direction called?",
+      "options": ["RAY", "XLINE", "LINE", "ARC"],
+      "correct_answer": "RAY",
+      "marks": 1
+    },
+    {
+      "id": "AC035",
+      "question": "Which command places evenly spaced point objects or blocks along the length or perimeter of an object?",
+      "options": ["DIVIDE", "MEASURE", "ARRAY", "OFFSET"],
+      "correct_answer": "DIVIDE",
+      "marks": 1
+    },
+    {
+      "id": "AC036",
+      "question": "Which command places point objects or blocks at measured intervals along an object?",
+      "options": ["MEASURE", "DIVIDE", "FILLET", "CHAMFER"],
+      "correct_answer": "MEASURE",
+      "marks": 1
+    },
+    {
+      "id": "AC037",
+      "question": "What does the JOIN command do to collinear lines or open arcs?",
+      "options": ["Combines them into a single object if they share endpoints or lie on the same path", "Groups them into a block", "Locks their layer", "Adds a fillet radius"],
+      "correct_answer": "Combines them into a single object if they share endpoints or lie on the same path",
+      "marks": 1
+    },
+    {
+      "id": "AC038",
+      "question": "Which command creates multiline text with formatting options like columns and paragraph alignment?",
+      "options": ["MTEXT", "TEXT", "QLEADER", "ATTDEF"],
+      "correct_answer": "MTEXT",
+      "marks": 1
+    },
+    {
+      "id": "AC039",
+      "question": "Which command defines an attribute tag that stores data inside a block?",
+      "options": ["ATTDEF", "BEDIT", "WBLOCK", "INSERT"],
+      "correct_answer": "ATTDEF",
+      "marks": 1
+    },
+    {
+      "id": "AC040",
+      "question": "Which command saves a selected block or objects out to a separate DWG file?",
+      "options": ["WBLOCK", "PURGE", "EXPORT", "SAVEAS"],
+      "correct_answer": "WBLOCK",
+      "marks": 1
+    },
+    {
+      "id": "AC041",
+      "question": "What does UCS stand for in AutoCAD?",
+      "options": ["User Coordinate System", "Universal CAD Standard", "Unified Contour Surface", "Utility Command Set"],
+      "correct_answer": "User Coordinate System",
+      "marks": 1
+    },
+    {
+      "id": "AC042",
+      "question": "Which command resets the User Coordinate System back to the World Coordinate System?",
+      "options": ["UCS followed by World", "PLAN", "VIEW", "LIMITS"],
+      "correct_answer": "UCS followed by World",
+      "marks": 1
+    },
+    {
+      "id": "AC043",
+      "question": "What does a Layout Viewport in paper space allow you to do?",
+      "options": ["Display a scaled view of model space on a sheet", "Edit system registry keys", "Compile LISP routines", "Create 3D meshes from images"],
+      "correct_answer": "Display a scaled view of model space on a sheet",
+      "marks": 1
+    },
+    {
+      "id": "AC044",
+      "question": "Which command opens the Plot / Print dialog box?",
+      "options": ["PLOT", "PAGESETUP", "EXPORT", "PUBLISH"],
+      "correct_answer": "PLOT",
+      "marks": 1
+    },
+    {
+      "id": "AC045",
+      "question": "Which keyboard shortcut toggles Grid display in AutoCAD?",
+      "options": ["F7", "F3", "F8", "F9"],
+      "correct_answer": "F7",
+      "marks": 1
+    },
+    {
+      "id": "AC046",
+      "question": "Which keyboard shortcut toggles Snap mode on or off?",
+      "options": ["F9", "F7", "F3", "F2"],
+      "correct_answer": "F9",
+      "marks": 1
+    },
+    {
+      "id": "AC047",
+      "question": "What does the DIST command measure?",
+      "options": ["Distance and angle between two points", "Total area of a closed polygon", "Volume of a 3D solid", "Number of vertices in a polyline"],
+      "correct_answer": "Distance and angle between two points",
+      "marks": 1
+    },
+    {
+      "id": "AC048",
+      "question": "Which command calculates the area and perimeter of selected objects or specified points?",
+      "options": ["AREA", "DIST", "ID", "LIST"],
+      "correct_answer": "AREA",
+      "marks": 1
+    },
+    {
+      "id": "AC049",
+      "question": "What does the ALIGN command do in 2D or 3D?",
+      "options": ["Moves, rotates, and optionally scales objects to align source points with destination points", "Copies objects along a spline", "Trims lines to a boundary", "Converts arcs to circles"],
+      "correct_answer": "Moves, rotates, and optionally scales objects to align source points with destination points",
+      "marks": 1
+    },
+    {
+      "id": "AC050",
+      "question": "Which file format is commonly used for data exchange between AutoCAD and other CAD programs?",
+      "options": [".dxf", ".mp4", ".exe", ".dll"],
+      "correct_answer": ".dxf",
+      "marks": 1
+    }
+  ],
+  "EPLAN": [
+    {
+      "id": "EP001",
+      "question": "What is EPLAN Electric P8 primarily used for?",
+      "options": ["Architectural floor plan rendering", "Electrical control and automation schematic design", "Structural steel finite element analysis", "Video game level design"],
+      "correct_answer": "Electrical control and automation schematic design",
+      "marks": 1
+    },
+    {
+      "id": "EP002",
+      "question": "What is the standard file extension for an EPLAN project?",
+      "options": [".elc", ".elk", ".dwg", ".epj"],
+      "correct_answer": ".elk",
+      "marks": 1
+    },
+    {
+      "id": "EP003",
+      "question": "In EPLAN, what is a Macro?",
+      "options": ["A reusable circuit or device representation such as a window, symbol, or page macro", "A hardware PLC firmware update", "A PDF export setting", "A cable duct sizing formula"],
+      "correct_answer": "A reusable circuit or device representation such as a window, symbol, or page macro",
+      "marks": 1
+    },
+    {
+      "id": "EP004",
+      "question": "What does DT stand for in EPLAN component identification?",
+      "options": ["Device Tag", "Data Terminal", "Design Template", "Drive Topology"],
+      "correct_answer": "Device Tag",
+      "marks": 1
+    },
+    {
+      "id": "EP005",
+      "question": "Which EPLAN navigator lets you view and place devices like contactors, relays, and sensors?",
+      "options": ["Device navigator", "Revision navigator", "Translation navigator", "Layer management"],
+      "correct_answer": "Device navigator",
+      "marks": 1
+    },
+    {
+      "id": "EP006",
+      "question": "What is the function of an interruption point in an EPLAN schematic?",
+      "options": ["Deletes a connection permanently", "Connects a signal or potential across pages or schematic areas", "Locks a page against editing", "Generates a bill of materials"],
+      "correct_answer": "Connects a signal or potential across pages or schematic areas",
+      "marks": 1
+    },
+    {
+      "id": "EP007",
+      "question": "Which report type lists all components, part numbers, and quantities used in a project?",
+      "options": ["Parts list / Bill of materials", "Plot frame overview", "Project structure overview", "Revision history"],
+      "correct_answer": "Parts list / Bill of materials",
+      "marks": 1
+    },
+    {
+      "id": "EP008",
+      "question": "In EPLAN Pro Panel, what is the primary focus of the workspace?",
+      "options": ["3D control cabinet layout, mounting, and routing", "Hydraulic pipe stress calculation", "PCB soldering simulation", "Landscape terrain modeling"],
+      "correct_answer": "3D control cabinet layout, mounting, and routing",
+      "marks": 1
+    },
+    {
+      "id": "EP009",
+      "question": "What is a Plot Frame in EPLAN?",
+      "options": ["A border and title block template applied to schematic pages", "A tool for cropping raster images", "A PLC I/O address table", "A wire color coding rule"],
+      "correct_answer": "A border and title block template applied to schematic pages",
+      "marks": 1
+    },
+    {
+      "id": "EP010",
+      "question": "Why does EPLAN use Function Definitions on symbols?",
+      "options": ["To define the electrical or logical behavior of a device such as a normally open contact or coil", "To set screen brightness", "To compress project backups", "To change font styles"],
+      "correct_answer": "To define the electrical or logical behavior of a device such as a normally open contact or coil",
+      "marks": 1
+    },
+    {
+      "id": "EP011",
+      "question": "Which navigator organizes schematic sheets by page name, type, and structure?",
+      "options": ["Page navigator", "Terminal strip navigator", "Cable navigator", "Parts management"],
+      "correct_answer": "Page navigator",
+      "marks": 1
+    },
+    {
+      "id": "EP012",
+      "question": "What does a Terminal Strip navigator help you manage?",
+      "options": ["Terminal blocks, jumpers, and terminal connections", "Printer spool queues", "3D lighting fixtures", "User login permissions"],
+      "correct_answer": "Terminal blocks, jumpers, and terminal connections",
+      "marks": 1
+    },
+    {
+      "id": "EP013",
+      "question": "What is the purpose of a Project Template (.ept) in EPLAN?",
+      "options": ["Provides predefined project structure, page settings, and standards for new projects", "Stores compiled PLC ladder logic", "Exports DXF files automatically", "Tracks time spent on a project"],
+      "correct_answer": "Provides predefined project structure, page settings, and standards for new projects",
+      "marks": 1
+    },
+    {
+      "id": "EP014",
+      "question": "Which macro type in EPLAN represents an entire schematic page?",
+      "options": ["Page macro (.emp)", "Window macro (.ema)", "Symbol macro (.ems)", "Panel macro (.epm)"],
+      "correct_answer": "Page macro (.emp)",
+      "marks": 1
+    },
+    {
+      "id": "EP015",
+      "question": "Which macro type in EPLAN represents a selected circuit area on a schematic page?",
+      "options": ["Window macro (.ema)", "Page macro (.emp)", "Form macro (.emf)", "Report macro (.erm)"],
+      "correct_answer": "Window macro (.ema)",
+      "marks": 1
+    },
+    {
+      "id": "EP016",
+      "question": "What does PLC stand for in industrial automation schematics?",
+      "options": ["Programmable Logic Controller", "Power Line Converter", "Phase Lock Circuit", "Panel Load Calculator"],
+      "correct_answer": "Programmable Logic Controller",
+      "marks": 1
+    },
+    {
+      "id": "EP017",
+      "question": "Which navigator in EPLAN is used to manage multi-core cables and connections?",
+      "options": ["Cable navigator", "Revision navigator", "Form navigator", "Article navigator"],
+      "correct_answer": "Cable navigator",
+      "marks": 1
+    },
+    {
+      "id": "EP018",
+      "question": "What does a Potential Definition point specify in EPLAN?",
+      "options": ["Electrical potential name, voltage, and type (such as AC, DC, or PE)", "Mounting rail length", "Cabinet IP rating", "Drawing print scale"],
+      "correct_answer": "Electrical potential name, voltage, and type (such as AC, DC, or PE)",
+      "marks": 1
+    },
+    {
+      "id": "EP019",
+      "question": "Which feature automatically numbers or renumbers devices across a project based on rules?",
+      "options": ["Numbering / Device numbering", "Compress project", "Check project", "Translate project"],
+      "correct_answer": "Numbering / Device numbering",
+      "marks": 1
+    },
+    {
+      "id": "EP020",
+      "question": "What is the purpose of 'Check project' in EPLAN?",
+      "options": ["Validates schematic consistency, missing connections, duplicates, and standard rules", "Creates a ZIP backup", "Changes UI language", "Imports 3D STEP files"],
+      "correct_answer": "Validates schematic consistency, missing connections, duplicates, and standard rules",
+      "marks": 1
+    },
+    {
+      "id": "EP021",
+      "question": "What is a Form in EPLAN?",
+      "options": ["A template used to format generated reports such as parts lists or terminal diagrams", "A 3D enclosure door", "A PLC input card", "A wire jumper bar"],
+      "correct_answer": "A template used to format generated reports such as parts lists or terminal diagrams",
+      "marks": 1
+    },
+    {
+      "id": "EP022",
+      "question": "Which prefix is commonly used in IEC standards for contactors or relays in schematics?",
+      "options": ["K", "M", "F", "Q"],
+      "correct_answer": "K",
+      "marks": 1
+    },
+    {
+      "id": "EP023",
+      "question": "Which prefix is commonly used in IEC standards for motors in electrical diagrams?",
+      "options": ["M", "K", "S", "H"],
+      "correct_answer": "M",
+      "marks": 1
+    },
+    {
+      "id": "EP024",
+      "question": "Which prefix is commonly used in IEC standards for fuses or overcurrent protective devices?",
+      "options": ["F", "X", "T", "U"],
+      "correct_answer": "F",
+      "marks": 1
+    },
+    {
+      "id": "EP025",
+      "question": "Which prefix is commonly used in IEC standards for terminal strips or terminal blocks?",
+      "options": ["X", "K", "M", "B"],
+      "correct_answer": "X",
+      "marks": 1
+    },
+    {
+      "id": "EP026",
+      "question": "What does a Cross-Reference indicate between a coil and its contacts in EPLAN?",
+      "options": ["The page and column/path where associated contacts or coils are located", "The wire insulation material", "The cabinet fan airflow", "The warranty period"],
+      "correct_answer": "The page and column/path where associated contacts or coils are located",
+      "marks": 1
+    },
+    {
+      "id": "EP027",
+      "question": "What is EPLAN Data Portal used for?",
+      "options": ["Accessing manufacturer part data, macros, and 3D models online", "Hosting live team video calls", "Compiling C++ code", "Calculating building HVAC loads"],
+      "correct_answer": "Accessing manufacturer part data, macros, and 3D models online",
+      "marks": 1
+    },
+    {
+      "id": "EP028",
+      "question": "What does 'Compress project' do in EPLAN?",
+      "options": ["Removes unused internal data and reduces project file size", "Converts schematics into raster images", "Deletes all reports", "Locks all device tags"],
+      "correct_answer": "Removes unused internal data and reduces project file size",
+      "marks": 1
+    },
+    {
+      "id": "EP029",
+      "question": "What is a Structure Box used for on an EPLAN schematic page?",
+      "options": ["Assigning higher-level function or mounting location structure to enclosed symbols", "Drawing a title block", "Inserting a table of contents", "Defining wire colors"],
+      "correct_answer": "Assigning higher-level function or mounting location structure to enclosed symbols",
+      "marks": 1
+    },
+    {
+      "id": "EP030",
+      "question": "Which report shows how terminals in a terminal strip are connected internally and externally?",
+      "options": ["Terminal diagram", "Plot frame overview", "Structure segment overview", "Revision log"],
+      "correct_answer": "Terminal diagram",
+      "marks": 1
+    },
+    {
+      "id": "EP031",
+      "question": "Which report lists all cables, their lengths, cores, and source/target connections?",
+      "options": ["Cable diagram / Cable overview", "Parts list", "Page overview", "Symbol overview"],
+      "correct_answer": "Cable diagram / Cable overview",
+      "marks": 1
+    },
+    {
+      "id": "EP032",
+      "question": "What is a PLC box in EPLAN?",
+      "options": ["A graphical representation of a PLC module or I/O card containing connection points", "A physical metal enclosure only", "A power supply unit", "A push-button switch"],
+      "correct_answer": "A graphical representation of a PLC module or I/O card containing connection points",
+      "marks": 1
+    },
+    {
+      "id": "EP033",
+      "question": "Which file format can EPLAN export to share I/O lists with PLC programming software?",
+      "options": ["AutomationML / AML or PLC exchange formats", "MP3", "WAV", "AVI"],
+      "correct_answer": "AutomationML / AML or PLC exchange formats",
+      "marks": 1
+    },
+    {
+      "id": "EP034",
+      "question": "What does 'Connection numbering' do in EPLAN?",
+      "options": ["Assigns wire/connection numbers across connected net segments", "Numbers schematic pages", "Counts total components", "Sets grid spacing"],
+      "correct_answer": "Assigns wire/connection numbers across connected net segments",
+      "marks": 1
+    },
+    {
+      "id": "EP035",
+      "question": "What is a Net in EPLAN?",
+      "options": ["A continuous electrically connected path of lines and connection points", "A wireless network adapter", "A project backup folder", "A page border"],
+      "correct_answer": "A continuous electrically connected path of lines and connection points",
+      "marks": 1
+    },
+    {
+      "id": "EP036",
+      "question": "Which page type is typically used for a cover sheet or table of contents?",
+      "options": ["Title page / Table of contents page", "Multi-line schematic page", "3D mounting layout page", "Cable diagram page"],
+      "correct_answer": "Title page / Table of contents page",
+      "marks": 1
+    },
+    {
+      "id": "EP037",
+      "question": "In EPLAN, what does a Black Box represent?",
+      "options": ["A placeholder or external assembly/device whose internal circuit is not detailed on the schematic", "A missing symbol error", "A dark-mode theme", "A ground connection"],
+      "correct_answer": "A placeholder or external assembly/device whose internal circuit is not detailed on the schematic",
+      "marks": 1
+    },
+    {
+      "id": "EP038",
+      "question": "Which feature helps translate project texts such as function texts into multiple languages?",
+      "options": ["Dictionary / Project translation", "Parts management", "Layer management", "Grid snap"],
+      "correct_answer": "Dictionary / Project translation",
+      "marks": 1
+    },
+    {
+      "id": "EP039",
+      "question": "What is a Symbol Library (.slk) in EPLAN?",
+      "options": ["A collection of electrical/fluid symbols used to place functions on schematics", "A list of project authors", "A printer driver file", "A 3D rendering texture"],
+      "correct_answer": "A collection of electrical/fluid symbols used to place functions on schematics",
+      "marks": 1
+    },
+    {
+      "id": "EP040",
+      "question": "What does 'Update reports' do after schematic edits?",
+      "options": ["Refreshes generated report pages so parts lists, terminal plans, and overviews reflect current project data", "Deletes all schematic pages", "Resets device tags to blank", "Closes the project"],
+      "correct_answer": "Refreshes generated report pages so parts lists, terminal plans, and overviews reflect current project data",
+      "marks": 1
+    },
+    {
+      "id": "EP041",
+      "question": "In 3D panel layout, what is a Mounting Rail used for?",
+      "options": ["Snapping and aligning DIN-rail mounted electrical components inside a cabinet", "Routing schematic wires on 2D pages", "Printing labels", "Calculating voltage drop"],
+      "correct_answer": "Snapping and aligning DIN-rail mounted electrical components inside a cabinet",
+      "marks": 1
+    },
+    {
+      "id": "EP042",
+      "question": "What is a Wiring Duct in 3D cabinet layout?",
+      "options": ["A slotted channel used to route and organize wires between devices", "A cooling fan", "A terminal block", "A circuit breaker"],
+      "correct_answer": "A slotted channel used to route and organize wires between devices",
+      "marks": 1
+    },
+    {
+      "id": "EP043",
+      "question": "What does a Connection Point designation identify on a component?",
+      "options": ["The specific terminal or pin number/name on a device (such as A1, A2, 13, 14)", "The drawing sheet number", "The company logo", "The file creation date"],
+      "correct_answer": "The specific terminal or pin number/name on a device (such as A1, A2, 13, 14)",
+      "marks": 1
+    },
+    {
+      "id": "EP044",
+      "question": "Which feature allows copying or moving a page while keeping or updating references?",
+      "options": ["Page navigator context actions (Copy/Move page)", "Parts management", "Dictionary settings", "Plot frame editor"],
+      "correct_answer": "Page navigator context actions (Copy/Move page)",
+      "marks": 1
+    },
+    {
+      "id": "EP045",
+      "question": "What is a Revision in EPLAN project management used for?",
+      "options": ["Tracking project versions, changes, and approval history", "Changing wire thickness", "Creating 3D macros", "Exporting CSV files"],
+      "correct_answer": "Tracking project versions, changes, and approval history",
+      "marks": 1
+    },
+    {
+      "id": "EP046",
+      "question": "Which prefix is commonly used in IEC standards for push buttons or switches?",
+      "options": ["S", "K", "M", "T"],
+      "correct_answer": "S",
+      "marks": 1
+    },
+    {
+      "id": "EP047",
+      "question": "Which prefix is commonly used in IEC standards for signaling devices such as indicator lamps or buzzers?",
+      "options": ["H", "F", "X", "Q"],
+      "correct_answer": "H",
+      "marks": 1
+    },
+    {
+      "id": "EP048",
+      "question": "Which prefix is commonly used in IEC standards for transformers?",
+      "options": ["T", "S", "H", "K"],
+      "correct_answer": "T",
+      "marks": 1
+    },
+    {
+      "id": "EP049",
+      "question": "What does 'Back up project' create?",
+      "options": ["An archived backup file (.zw1) containing the project and required data", "A PDF drawing only", "A single line diagram", "A hardware PLC program"],
+      "correct_answer": "An archived backup file (.zw1) containing the project and required data",
+      "marks": 1
+    },
+    {
+      "id": "EP050",
+      "question": "Why are standardized macros and part numbers important in EPLAN?",
+      "options": ["They ensure consistent symbols, connection points, BOM accuracy, and faster engineering", "They prevent projects from being saved", "They eliminate the need for electrical standards", "They convert 2D drawings into videos"],
+      "correct_answer": "They ensure consistent symbols, connection points, BOM accuracy, and faster engineering",
+      "marks": 1
+    }
+  ],
+  "Revit": [
+    {
+      "id": "RV001",
+      "question": "What modeling approach is Autodesk Revit built around?",
+      "options": ["Building Information Modeling (BIM)", "Non-parametric surface meshing", "2D vector drafting only", "GIS raster mapping"],
+      "correct_answer": "Building Information Modeling (BIM)",
+      "marks": 1
+    },
+    {
+      "id": "RV002",
+      "question": "What is the standard file extension for a Revit project file?",
+      "options": [".rfa", ".rvt", ".rte", ".dwg"],
+      "correct_answer": ".rvt",
+      "marks": 1
+    },
+    {
+      "id": "RV003",
+      "question": "What is the file extension for a loadable Revit family file?",
+      "options": [".rfa", ".rvt", ".ifc", ".nwc"],
+      "correct_answer": ".rfa",
+      "marks": 1
+    },
+    {
+      "id": "RV004",
+      "question": "In Revit, what are Levels primarily used for?",
+      "options": ["Defining horizontal elevation planes such as floor stories or ceiling heights", "Controlling wall material transparency", "Sorting schedule columns alphabetically", "Setting sun path azimuth angles"],
+      "correct_answer": "Defining horizontal elevation planes such as floor stories or ceiling heights",
+      "marks": 1
+    },
+    {
+      "id": "RV005",
+      "question": "What is the difference between a Type parameter and an Instance parameter?",
+      "options": ["Type parameters apply to all elements of that family type; Instance parameters apply to an individual placed element", "Type parameters cannot have numerical values; Instance parameters only store text", "Type parameters only exist in schedules; Instance parameters only exist in 3D views", "There is no difference between them"],
+      "correct_answer": "Type parameters apply to all elements of that family type; Instance parameters apply to an individual placed element",
+      "marks": 1
+    },
+    {
+      "id": "RV006",
+      "question": "Which panel lets you switch between floor plans, elevations, sections, 3D views, and schedules?",
+      "options": ["Project Browser", "Options Bar", "View Cube", "Status Bar"],
+      "correct_answer": "Project Browser",
+      "marks": 1
+    },
+    {
+      "id": "RV007",
+      "question": "What does a View Range control in a plan view?",
+      "options": ["Which elements are visible above, at, and below the cut plane", "The DPI resolution of printed sheets", "The number of undo steps", "The project coordinates system"],
+      "correct_answer": "Which elements are visible above, at, and below the cut plane",
+      "marks": 1
+    },
+    {
+      "id": "RV008",
+      "question": "How do Schedules in Revit relate to the model?",
+      "options": ["They are live tabular views of model data that update dynamically with model changes", "They are static spreadsheets disconnected from elements", "They only export to CSV without displaying in Revit", "They replace floor plan views"],
+      "correct_answer": "They are live tabular views of model data that update dynamically with model changes",
+      "marks": 1
+    },
+    {
+      "id": "RV009",
+      "question": "Which datum element helps align structural and architectural layouts across vertical planes?",
+      "options": ["Grid", "Tag", "Callout", "Detail Line"],
+      "correct_answer": "Grid",
+      "marks": 1
+    },
+    {
+      "id": "RV010",
+      "question": "What is a Workset used for in a workshared Revit model?",
+      "options": ["Grouping elements so multiple team members can edit different parts of the model simultaneously", "Creating curved roofs", "Generating rendering lighting", "Converting Imperial units to Metric"],
+      "correct_answer": "Grouping elements so multiple team members can edit different parts of the model simultaneously",
+      "marks": 1
+    },
+    {
+      "id": "RV011",
+      "question": "What does a View Template store?",
+      "options": ["Reusable view settings such as scale, visibility/graphics overrides, and detail level", "3D terrain mesh points", "Structural load combinations", "Wall reinforcement rebar diameters"],
+      "correct_answer": "Reusable view settings such as scale, visibility/graphics overrides, and detail level",
+      "marks": 1
+    },
+    {
+      "id": "RV012",
+      "question": "Which open BIM exchange format is commonly used to share building models across different CAD/BIM platforms?",
+      "options": ["IFC", "MP3", "PSD", "WAV"],
+      "correct_answer": "IFC",
+      "marks": 1
+    },
+    {
+      "id": "RV013",
+      "question": "What is the file extension for a Revit project template?",
+      "options": [".rte", ".rvt", ".rfa", ".adsk"],
+      "correct_answer": ".rte",
+      "marks": 1
+    },
+    {
+      "id": "RV014",
+      "question": "Which shortcut opens Visibility/Graphics Overrides in Revit?",
+      "options": ["VG or VV", "HH", "RR", "TL"],
+      "correct_answer": "VG or VV",
+      "marks": 1
+    },
+    {
+      "id": "RV015",
+      "question": "What does the shortcut TL toggle in Revit?",
+      "options": ["Thin Lines", "Top Level", "Text Leader", "Transfer Legend"],
+      "correct_answer": "Thin Lines",
+      "marks": 1
+    },
+    {
+      "id": "RV016",
+      "question": "Which shortcut temporarily hides selected elements in the active view?",
+      "options": ["HH", "VV", "DI", "MV"],
+      "correct_answer": "HH",
+      "marks": 1
+    },
+    {
+      "id": "RV017",
+      "question": "Which shortcut resets temporary hide/isolate in the active view?",
+      "options": ["HR", "HI", "IC", "ZE"],
+      "correct_answer": "HR",
+      "marks": 1
+    },
+    {
+      "id": "RV018",
+      "question": "Which shortcut creates a dimension in Revit?",
+      "options": ["DI", "TG", "WA", "CM"],
+      "correct_answer": "DI",
+      "marks": 1
+    },
+    {
+      "id": "RV019",
+      "question": "Which shortcut starts the Wall tool in Revit?",
+      "options": ["WA", "DR", "WN", "FL"],
+      "correct_answer": "WA",
+      "marks": 1
+    },
+    {
+      "id": "RV020",
+      "question": "Which shortcut starts the Door tool in Revit?",
+      "options": ["DR", "WA", "RM", "GR"],
+      "correct_answer": "DR",
+      "marks": 1
+    },
+    {
+      "id": "RV021",
+      "question": "Which shortcut starts the Window tool in Revit?",
+      "options": ["WN", "DR", "LL", "SB"],
+      "correct_answer": "WN",
+      "marks": 1
+    },
+    {
+      "id": "RV022",
+      "question": "What is a Hosted family in Revit?",
+      "options": ["A family that requires a host element such as a wall, floor, ceiling, or roof to be placed", "A family that only exists in schedules", "A family with no geometry", "A linked CAD file"],
+      "correct_answer": "A family that requires a host element such as a wall, floor, ceiling, or roof to be placed",
+      "marks": 1
+    },
+    {
+      "id": "RV023",
+      "question": "What is a Room element in architectural Revit modeling?",
+      "options": ["A spatial volume bounded by room-bounding elements such as walls, floors, ceilings, and room separation lines", "A structural steel beam", "A roof drainage gutter", "A title block border"],
+      "correct_answer": "A spatial volume bounded by room-bounding elements such as walls, floors, ceilings, and room separation lines",
+      "marks": 1
+    },
+    {
+      "id": "RV024",
+      "question": "What does a Tag do in a Revit view?",
+      "options": ["Displays annotation text reading parameter values of a tagged model element", "Changes wall thickness automatically", "Deletes duplicate elements", "Exports a Navisworks file"],
+      "correct_answer": "Displays annotation text reading parameter values of a tagged model element",
+      "marks": 1
+    },
+    {
+      "id": "RV025",
+      "question": "What is a Section Box in a 3D view used for?",
+      "options": ["Cropping or slicing the 3D model to inspect interior spaces or specific zones", "Adding structural loads", "Creating a schedule filter", "Setting project north"],
+      "correct_answer": "Cropping or slicing the 3D model to inspect interior spaces or specific zones",
+      "marks": 1
+    },
+    {
+      "id": "RV026",
+      "question": "What is the difference between Project North and True North?",
+      "options": ["Project North is oriented for convenient drafting/orthogonal alignment; True North reflects real-world geographic north", "Project North is only used in 3D views; True North is only used in schedules", "They are always identical and cannot differ", "True North only applies to furniture"],
+      "correct_answer": "Project North is oriented for convenient drafting/orthogonal alignment; True North reflects real-world geographic north",
+      "marks": 1
+    },
+    {
+      "id": "RV027",
+      "question": "What is a Design Option in Revit used for?",
+      "options": ["Evaluating alternative design proposals within the same project model without duplicating the entire file", "Changing monitor resolution", "Compressing textures", "Printing sheets to PDF"],
+      "correct_answer": "Evaluating alternative design proposals within the same project model without duplicating the entire file",
+      "marks": 1
+    },
+    {
+      "id": "RV028",
+      "question": "What is a Legend view in Revit?",
+      "options": ["A view that displays symbols, components, or annotations with descriptions and can be placed on multiple sheets", "A 3D walkthrough animation", "A structural analysis report", "A cloud backup log"],
+      "correct_answer": "A view that displays symbols, components, or annotations with descriptions and can be placed on multiple sheets",
+      "marks": 1
+    },
+    {
+      "id": "RV029",
+      "question": "What is a Sheet in Revit?",
+      "options": ["A printable drawing layout containing a title block and placed views or schedules", "A single wall type", "A material swatch", "A shared parameter file"],
+      "correct_answer": "A printable drawing layout containing a title block and placed views or schedules",
+      "marks": 1
+    },
+    {
+      "id": "RV030",
+      "question": "What is a Callout view?",
+      "options": ["A cropped, detailed view of part of a plan, section, or elevation at a larger scale", "A schedule of doors", "A solar study", "A material takeoff"],
+      "correct_answer": "A cropped, detailed view of part of a plan, section, or elevation at a larger scale",
+      "marks": 1
+    },
+    {
+      "id": "RV031",
+      "question": "What does 'Synchronize with Central' do in a workshared project?",
+      "options": ["Saves local changes to the central model and pulls recent updates made by other team members", "Deletes the central model", "Exports all views to DWG", "Resets all levels to zero"],
+      "correct_answer": "Saves local changes to the central model and pulls recent updates made by other team members",
+      "marks": 1
+    },
+    {
+      "id": "RV032",
+      "question": "What is a Shared Parameter in Revit?",
+      "options": ["A parameter stored in an external text file so it can be used across multiple families, projects, tags, and schedules", "A temporary view override", "A locked system property", "A camera focal length"],
+      "correct_answer": "A parameter stored in an external text file so it can be used across multiple families, projects, tags, and schedules",
+      "marks": 1
+    },
+    {
+      "id": "RV033",
+      "question": "What is a System Family in Revit?",
+      "options": ["A built-in family defined within the project (such as walls, floors, roofs, ceilings, and stairs) that cannot be created as a standalone .rfa file", "A downloadable furniture object", "A title block family", "A generic annotation symbol"],
+      "correct_answer": "A built-in family defined within the project (such as walls, floors, roofs, ceilings, and stairs) that cannot be created as a standalone .rfa file",
+      "marks": 1
+    },
+    {
+      "id": "RV034",
+      "question": "What is a Group in Revit?",
+      "options": ["A collection of model or detail elements that can be copied, moved, or edited together", "A user permission role", "A rendering preset", "A coordinate base point"],
+      "correct_answer": "A collection of model or detail elements that can be copied, moved, or edited together",
+      "marks": 1
+    },
+    {
+      "id": "RV035",
+      "question": "What does 'Pin' (PN) do to an element in Revit?",
+      "options": ["Prevents accidental moving or deletion of a critical element such as a grid, level, or linked model", "Pins a view to the top of the screen", "Locks a schedule column", "Highlights clash points"],
+      "correct_answer": "Prevents accidental moving or deletion of a critical element such as a grid, level, or linked model",
+      "marks": 1
+    },
+    {
+      "id": "RV036",
+      "question": "What is Interference Check in Revit used for?",
+      "options": ["Detecting clashes or intersections between selected categories or linked models", "Checking spelling in notes", "Calculating concrete slump", "Optimizing graphics card memory"],
+      "correct_answer": "Detecting clashes or intersections between selected categories or linked models",
+      "marks": 1
+    },
+    {
+      "id": "RV037",
+      "question": "What does a View Filter allow you to do?",
+      "options": ["Override visibility or graphic display of elements in a view based on rule criteria such as parameter values", "Crop a sheet border", "Change project units", "Create a new level"],
+      "correct_answer": "Override visibility or graphic display of elements in a view based on rule criteria such as parameter values",
+      "marks": 1
+    },
+    {
+      "id": "RV038",
+      "question": "What does 'Copy/Monitor' help coordinate between disciplines (such as architecture and structure)?",
+      "options": ["Copies key elements like grids, levels, or columns from a linked model and alerts you if they move or change", "Copies materials to a new project", "Monitors CPU usage", "Exports schedules to Excel"],
+      "correct_answer": "Copies key elements like grids, levels, or columns from a linked model and alerts you if they move or change",
+      "marks": 1
+    },
+    {
+      "id": "RV039",
+      "question": "What are Phases in Revit used for?",
+      "options": ["Tracking construction stages such as Existing, Demolished, and New Construction", "Setting wall colors", "Defining stair riser heights", "Naming floor plans"],
+      "correct_answer": "Tracking construction stages such as Existing, Demolished, and New Construction",
+      "marks": 1
+    },
+    {
+      "id": "RV040",
+      "question": "Which detail level shows the highest level of geometric detail in a view?",
+      "options": ["Fine", "Coarse", "Medium", "Draft"],
+      "correct_answer": "Fine",
+      "marks": 1
+    },
+    {
+      "id": "RV041",
+      "question": "What does the Align (AL) tool do?",
+      "options": ["Aligns one or more elements with a selected reference line, face, or point, with optional locking", "Mirrors elements across a center line", "Splits a wall into two segments", "Creates a floor slab"],
+      "correct_answer": "Aligns one or more elements with a selected reference line, face, or point, with optional locking",
+      "marks": 1
+    },
+    {
+      "id": "RV042",
+      "question": "What does the Split Element (SL) tool do on a wall, line, or duct?",
+      "options": ["Divides a continuous element into two separate segments at a picked point", "Deletes the entire element", "Converts a wall into a curtain wall", "Joins two perpendicular walls"],
+      "correct_answer": "Divides a continuous element into two separate segments at a picked point",
+      "marks": 1
+    },
+    {
+      "id": "RV043",
+      "question": "What does 'Trim/Extend to Corner' (TR) do?",
+      "options": ["Trims or extends two selected linear elements such as walls or lines to meet at a corner", "Creates a curved fillet", "Offsets a grid line", "Measures diagonal distance"],
+      "correct_answer": "Trims or extends two selected linear elements such as walls or lines to meet at a corner",
+      "marks": 1
+    },
+    {
+      "id": "RV044",
+      "question": "What is a Scope Box in Revit?",
+      "options": ["A 3D bounding box used to control the extents of datum elements like grids and levels and crop views consistently", "A structural footing", "A mechanical air terminal", "A sheet title block"],
+      "correct_answer": "A 3D bounding box used to control the extents of datum elements like grids and levels and crop views consistently",
+      "marks": 1
+    },
+    {
+      "id": "RV045",
+      "question": "What is a Material Takeoff schedule used for?",
+      "options": ["Quantifying material areas, volumes, and costs used across model elements", "Listing only doors and windows", "Showing project revision dates", "Exporting PDFs"],
+      "correct_answer": "Quantifying material areas, volumes, and costs used across model elements",
+      "marks": 1
+    },
+    {
+      "id": "RV046",
+      "question": "What does a Toposolid / Topography represent in site modeling?",
+      "options": ["Terrain and site elevation contours in a model", "Interior ceiling tiles", "Electrical conduit runs", "Window glazing"],
+      "correct_answer": "Terrain and site elevation contours in a model",
+      "marks": 1
+    },
+    {
+      "id": "RV047",
+      "question": "What does 'Create Similar' (CS) do when an element is selected?",
+      "options": ["Starts the placement tool for the same family and type as the selected element", "Creates an identical copy at the exact same coordinates", "Deletes similar elements", "Opens the family editor"],
+      "correct_answer": "Starts the placement tool for the same family and type as the selected element",
+      "marks": 1
+    },
+    {
+      "id": "RV048",
+      "question": "What is a Key Schedule in Revit?",
+      "options": ["A schedule where rows represent named presets (keys) that populate parameter values for multiple elements", "A schedule of security keys only", "A view showing room tags", "A CAD link manager"],
+      "correct_answer": "A schedule where rows represent named presets (keys) that populate parameter values for multiple elements",
+      "marks": 1
+    },
+    {
+      "id": "RV049",
+      "question": "What happens when you edit a Loadable Family in the Family Editor and load it back into the project?",
+      "options": ["Instances of that family in the project update with the modified family definition", "The project file is automatically renamed", "All views are deleted", "Dimensions are converted to text"],
+      "correct_answer": "Instances of that family in the project update with the modified family definition",
+      "marks": 1
+    },
+    {
+      "id": "RV050",
+      "question": "What is the purpose of 'Purge Unused' in Revit?",
+      "options": ["Removes unused families, types, materials, and styles from the project to reduce file size and clean up browsers", "Deletes all unplaced views", "Removes grids and levels", "Exports an IFC file"],
+      "correct_answer": "Removes unused families, types, materials, and styles from the project to reduce file size and clean up browsers",
+      "marks": 1
+    }
+  ],
+  "Python Basic": [
+    {
+      "id": "PY001",
+      "question": "Which keyword is used to define a function in Python?",
+      "options": ["func", "define", "def", "function"],
+      "correct_answer": "def",
+      "marks": 1
+    },
+    {
+      "id": "PY002",
+      "question": "What is the output of len([10, 20, 30, 40])?",
+      "options": ["3", "4", "5", "Error"],
+      "correct_answer": "4",
+      "marks": 1
+    },
+    {
+      "id": "PY003",
+      "question": "Which Python data type is immutable?",
+      "options": ["list", "dict", "set", "tuple"],
+      "correct_answer": "tuple",
+      "marks": 1
+    },
+    {
+      "id": "PY004",
+      "question": "What does the 'break' statement do inside a loop?",
+      "options": ["Skips the current iteration", "Terminates the loop immediately", "Restarts the loop from index 0", "Pauses execution for 1 second"],
+      "correct_answer": "Terminates the loop immediately",
+      "marks": 1
+    },
+    {
+      "id": "PY005",
+      "question": "Which built-in function returns the data type of an object?",
+      "options": ["typeof()", "dtype()", "type()", "kind()"],
+      "correct_answer": "type()",
+      "marks": 1
+    },
+    {
+      "id": "PY006",
+      "question": "How do you start a single-line comment in Python?",
+      "options": ["//", "/*", "#", "--"],
+      "correct_answer": "#",
+      "marks": 1
+    },
+    {
+      "id": "PY007",
+      "question": "What is the result of 2 ** 3 in Python?",
+      "options": ["6", "8", "9", "5"],
+      "correct_answer": "8",
+      "marks": 1
+    },
+    {
+      "id": "PY008",
+      "question": "Which method adds a single element to the end of a list?",
+      "options": ["add()", "push()", "append()", "insert_end()"],
+      "correct_answer": "append()",
+      "marks": 1
+    },
+    {
+      "id": "PY009",
+      "question": "Which block handles exceptions raised in a try block?",
+      "options": ["catch", "except", "error", "handle"],
+      "correct_answer": "except",
+      "marks": 1
+    },
+    {
+      "id": "PY010",
+      "question": "Which module in Python's standard library is used for JSON parsing?",
+      "options": ["json", "pickle", "csv", "marshal"],
+      "correct_answer": "json",
+      "marks": 1
+    },
+    {
+      "id": "PY011",
+      "question": "What is the output of type(3.14)?",
+      "options": ["<class 'int'>", "<class 'float'>", "<class 'str'>", "<class 'decimal'>"],
+      "correct_answer": "<class 'float'>",
+      "marks": 1
+    },
+    {
+      "id": "PY012",
+      "question": "Which keyword is used to check a conditional branch after an 'if' statement?",
+      "options": ["elseif", "elif", "else if", "when"],
+      "correct_answer": "elif",
+      "marks": 1
+    },
+    {
+      "id": "PY013",
+      "question": "What is the output of 10 // 3 in Python?",
+      "options": ["3.33", "3", "4", "1"],
+      "correct_answer": "3",
+      "marks": 1
+    },
+    {
+      "id": "PY014",
+      "question": "What is the output of 10 % 3 in Python?",
+      "options": ["1", "3", "0", "2"],
+      "correct_answer": "1",
+      "marks": 1
+    },
+    {
+      "id": "PY015",
+      "question": "What does the 'continue' statement do inside a loop?",
+      "options": ["Skips the rest of the current iteration and moves to the next iteration", "Exits the entire program", "Deletes the loop counter", "Repeats the same iteration forever"],
+      "correct_answer": "Skips the rest of the current iteration and moves to the next iteration",
+      "marks": 1
+    },
+    {
+      "id": "PY016",
+      "question": "How are code blocks grouped in Python?",
+      "options": ["Indentation (whitespace)", "Curly braces {}", "Parentheses ()", "Semicolons ;"],
+      "correct_answer": "Indentation (whitespace)",
+      "marks": 1
+    },
+    {
+      "id": "PY017",
+      "question": "Which built-in function reads user input from the console as a string?",
+      "options": ["input()", "scan()", "read()", "get()"],
+      "correct_answer": "input()",
+      "marks": 1
+    },
+    {
+      "id": "PY018",
+      "question": "What is the output of bool(0)?",
+      "options": ["False", "True", "0", "None"],
+      "correct_answer": "False",
+      "marks": 1
+    },
+    {
+      "id": "PY019",
+      "question": "What is the output of bool('') (empty string)?",
+      "options": ["False", "True", "None", "Error"],
+      "correct_answer": "False",
+      "marks": 1
+    },
+    {
+      "id": "PY020",
+      "question": "Which method removes and returns the last element of a list by default?",
+      "options": ["pop()", "remove()", "discard()", "clear()"],
+      "correct_answer": "pop()",
+      "marks": 1
+    },
+    {
+      "id": "PY021",
+      "question": "Which method removes the first matching value from a list?",
+      "options": ["remove()", "pop()", "del_item()", "erase()"],
+      "correct_answer": "remove()",
+      "marks": 1
+    },
+    {
+      "id": "PY022",
+      "question": "How do you access the first character of a string s?",
+      "options": ["s[0]", "s[1]", "s.first()", "s[-0]"],
+      "correct_answer": "s[0]",
+      "marks": 1
+    },
+    {
+      "id": "PY023",
+      "question": "How do you access the last element of a non-empty list nums?",
+      "options": ["nums[-1]", "nums[last]", "nums[0]", "nums.end()"],
+      "correct_answer": "nums[-1]",
+      "marks": 1
+    },
+    {
+      "id": "PY024",
+      "question": "What is the output of 'Py' + 'thon'?",
+      "options": ["Python", "Py thon", "Error", "Py*thon"],
+      "correct_answer": "Python",
+      "marks": 1
+    },
+    {
+      "id": "PY025",
+      "question": "What is the output of 'ha' * 3?",
+      "options": ["hahaha", "ha3", "Error", "ha ha ha"],
+      "correct_answer": "hahaha",
+      "marks": 1
+    },
+    {
+      "id": "PY026",
+      "question": "Which string method converts all characters to lowercase?",
+      "options": ["lower()", "downcase()", "to_lower()", "small()"],
+      "correct_answer": "lower()",
+      "marks": 1
+    },
+    {
+      "id": "PY027",
+      "question": "Which string method removes leading and trailing whitespace?",
+      "options": ["strip()", "trim()", "clean()", "cut()"],
+      "correct_answer": "strip()",
+      "marks": 1
+    },
+    {
+      "id": "PY028",
+      "question": "Which string method splits a string into a list using a separator?",
+      "options": ["split()", "explode()", "divide()", "slice()"],
+      "correct_answer": "split()",
+      "marks": 1
+    },
+    {
+      "id": "PY029",
+      "question": "Which string method joins elements of an iterable with a separator string?",
+      "options": ["join()", "concat()", "merge()", "append()"],
+      "correct_answer": "join()",
+      "marks": 1
+    },
+    {
+      "id": "PY030",
+      "question": "Which data structure stores unique unordered elements in Python?",
+      "options": ["set", "list", "tuple", "str"],
+      "correct_answer": "set",
+      "marks": 1
+    },
+    {
+      "id": "PY031",
+      "question": "Which data structure stores key-value pairs in Python?",
+      "options": ["dict", "set", "tuple", "frozenset"],
+      "correct_answer": "dict",
+      "marks": 1
+    },
+    {
+      "id": "PY032",
+      "question": "How do you safely get a value for key 'age' from dictionary d without raising KeyError?",
+      "options": ["d.get('age')", "d['age']!", "d.fetch('age')", "d.find('age')"],
+      "correct_answer": "d.get('age')",
+      "marks": 1
+    },
+    {
+      "id": "PY033",
+      "question": "Which dictionary method returns all keys of dictionary d?",
+      "options": ["d.keys()", "d.values()", "d.items()", "d.all()"],
+      "correct_answer": "d.keys()",
+      "marks": 1
+    },
+    {
+      "id": "PY034",
+      "question": "Which dictionary method returns key-value pairs as tuples?",
+      "options": ["d.items()", "d.pairs()", "d.entries()", "d.keys()"],
+      "correct_answer": "d.items()",
+      "marks": 1
+    },
+    {
+      "id": "PY035",
+      "question": "What does the range(5) function generate?",
+      "options": ["Numbers from 0 to 4", "Numbers from 1 to 5", "Numbers from 0 to 5", "A list of five zeros"],
+      "correct_answer": "Numbers from 0 to 4",
+      "marks": 1
+    },
+    {
+      "id": "PY036",
+      "question": "What does range(2, 8, 2) produce?",
+      "options": ["2, 4, 6", "2, 4, 6, 8", "2, 5, 8", "0, 2, 4, 6"],
+      "correct_answer": "2, 4, 6",
+      "marks": 1
+    },
+    {
+      "id": "PY037",
+      "question": "Which keyword returns a value from a function?",
+      "options": ["return", "yield_val", "output", "send"],
+      "correct_answer": "return",
+      "marks": 1
+    },
+    {
+      "id": "PY038",
+      "question": "What value does a function return if it has no return statement?",
+      "options": ["None", "0", "False", "Empty string"],
+      "correct_answer": "None",
+      "marks": 1
+    },
+    {
+      "id": "PY039",
+      "question": "Which operator checks value equality in Python?",
+      "options": ["==", "=", "===", "!="],
+      "correct_answer": "==",
+      "marks": 1
+    },
+    {
+      "id": "PY040",
+      "question": "Which operator checks logical AND in Python?",
+      "options": ["and", "&&", "&", "all"],
+      "correct_answer": "and",
+      "marks": 1
+    },
+    {
+      "id": "PY041",
+      "question": "Which operator checks logical OR in Python?",
+      "options": ["or", "||", "|", "any"],
+      "correct_answer": "or",
+      "marks": 1
+    },
+    {
+      "id": "PY042",
+      "question": "Which operator negates a boolean expression in Python?",
+      "options": ["not", "!", "~", "no"],
+      "correct_answer": "not",
+      "marks": 1
+    },
+    {
+      "id": "PY043",
+      "question": "Which operator tests whether a value is present in a sequence or collection?",
+      "options": ["in", "has", "contains", "within"],
+      "correct_answer": "in",
+      "marks": 1
+    },
+    {
+      "id": "PY044",
+      "question": "What does the built-in function int('25') return?",
+      "options": ["25 (integer)", "'25' (string)", "25.0 (float)", "ValueError"],
+      "correct_answer": "25 (integer)",
+      "marks": 1
+    },
+    {
+      "id": "PY045",
+      "question": "What does the built-in function sorted([3, 1, 2]) return?",
+      "options": ["[1, 2, 3]", "None", "[3, 2, 1]", "Error"],
+      "correct_answer": "[1, 2, 3]",
+      "marks": 1
+    },
+    {
+      "id": "PY046",
+      "question": "What does the built-in function max([4, 9, 1, 7]) return?",
+      "options": ["9", "1", "21", "4"],
+      "correct_answer": "9",
+      "marks": 1
+    },
+    {
+      "id": "PY047",
+      "question": "What does the built-in function sum([1, 2, 3, 4]) return?",
+      "options": ["10", "24", "4", "6"],
+      "correct_answer": "10",
+      "marks": 1
+    },
+    {
+      "id": "PY048",
+      "question": "Which keyword is used to import a module in Python?",
+      "options": ["import", "include", "require", "using"],
+      "correct_answer": "import",
+      "marks": 1
+    },
+    {
+      "id": "PY049",
+      "question": "Which statement opens a file safely so it closes automatically after the block?",
+      "options": ["with open('data.txt', 'r') as f:", "open_safe('data.txt')", "file('data.txt').auto()", "try open('data.txt')"],
+      "correct_answer": "with open('data.txt', 'r') as f:",
+      "marks": 1
+    },
+    {
+      "id": "PY050",
+      "question": "What is the output of [x * 2 for x in [1, 2, 3]]?",
+      "options": ["[2, 4, 6]", "[1, 2, 3, 1, 2, 3]", "[1, 4, 9]", "(2, 4, 6)"],
+      "correct_answer": "[2, 4, 6]",
+      "marks": 1
+    }
+  ]
+}

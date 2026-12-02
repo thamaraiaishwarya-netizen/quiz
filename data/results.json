@@ -1,0 +1,944 @@
+[
+  {
+    "attempt_id": "QUIZ20260002",
+    "student_id": "STUDENT001",
+    "student_name": "Aishwarya Thamarai",
+    "staff_name": "Kaviya",
+    "domain": "Python Basic",
+    "total_questions": 50,
+    "correct_answers": 8,
+    "wrong_answers": 42,
+    "total_marks": 50,
+    "obtained_marks": 8,
+    "percentage": 16,
+    "status": "Fail",
+    "date": "2026-12-02",
+    "quiz_datetime": "2026-12-02 17:00",
+    "submitted_at": "2026-12-02 17:02:46",
+    "time_taken_seconds": 124,
+    "auto_submitted": false,
+    "breakdown": [
+      {
+        "id": "PY001",
+        "question": "Which keyword is used to define a function in Python?",
+        "selected_answer": "def",
+        "correct_answer": "def",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY002",
+        "question": "What is the output of len([10, 20, 30, 40])?",
+        "selected_answer": "3",
+        "correct_answer": "4",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY003",
+        "question": "Which Python data type is immutable?",
+        "selected_answer": "list",
+        "correct_answer": "tuple",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY004",
+        "question": "What does the 'break' statement do inside a loop?",
+        "selected_answer": "Skips the current iteration",
+        "correct_answer": "Terminates the loop immediately",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY005",
+        "question": "Which built-in function returns the data type of an object?",
+        "selected_answer": "typeof()",
+        "correct_answer": "type()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY006",
+        "question": "How do you start a single-line comment in Python?",
+        "selected_answer": "#",
+        "correct_answer": "#",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY007",
+        "question": "What is the result of 2 ** 3 in Python?",
+        "selected_answer": "8",
+        "correct_answer": "8",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY008",
+        "question": "Which method adds a single element to the end of a list?",
+        "selected_answer": "append()",
+        "correct_answer": "append()",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY009",
+        "question": "Which block handles exceptions raised in a try block?",
+        "selected_answer": "except",
+        "correct_answer": "except",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY010",
+        "question": "Which module in Python's standard library is used for JSON parsing?",
+        "selected_answer": "json",
+        "correct_answer": "json",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY011",
+        "question": "What is the output of type(3.14)?",
+        "selected_answer": "<class 'float'>",
+        "correct_answer": "<class 'float'>",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY012",
+        "question": "Which keyword is used to check a conditional branch after an 'if' statement?",
+        "selected_answer": "elif",
+        "correct_answer": "elif",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "PY013",
+        "question": "What is the output of 10 // 3 in Python?",
+        "selected_answer": "3.33",
+        "correct_answer": "3",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY014",
+        "question": "What is the output of 10 % 3 in Python?",
+        "selected_answer": "0",
+        "correct_answer": "1",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY015",
+        "question": "What does the 'continue' statement do inside a loop?",
+        "selected_answer": "Exits the entire program",
+        "correct_answer": "Skips the rest of the current iteration and moves to the next iteration",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY016",
+        "question": "How are code blocks grouped in Python?",
+        "selected_answer": "Curly braces {}",
+        "correct_answer": "Indentation (whitespace)",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY017",
+        "question": "Which built-in function reads user input from the console as a string?",
+        "selected_answer": "scan()",
+        "correct_answer": "input()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY018",
+        "question": "What is the output of bool(0)?",
+        "selected_answer": "0",
+        "correct_answer": "False",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY019",
+        "question": "What is the output of bool('') (empty string)?",
+        "selected_answer": "None",
+        "correct_answer": "False",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY020",
+        "question": "Which method removes and returns the last element of a list by default?",
+        "selected_answer": "discard()",
+        "correct_answer": "pop()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY021",
+        "question": "Which method removes the first matching value from a list?",
+        "selected_answer": "del_item()",
+        "correct_answer": "remove()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY022",
+        "question": "How do you access the first character of a string s?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "s[0]",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY023",
+        "question": "How do you access the last element of a non-empty list nums?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "nums[-1]",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY024",
+        "question": "What is the output of 'Py' + 'thon'?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "Python",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY025",
+        "question": "What is the output of 'ha' * 3?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "hahaha",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY026",
+        "question": "Which string method converts all characters to lowercase?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "lower()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY027",
+        "question": "Which string method removes leading and trailing whitespace?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "strip()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY028",
+        "question": "Which string method splits a string into a list using a separator?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "split()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY029",
+        "question": "Which string method joins elements of an iterable with a separator string?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "join()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY030",
+        "question": "Which data structure stores unique unordered elements in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "set",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY031",
+        "question": "Which data structure stores key-value pairs in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "dict",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY032",
+        "question": "How do you safely get a value for key 'age' from dictionary d without raising KeyError?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "d.get('age')",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY033",
+        "question": "Which dictionary method returns all keys of dictionary d?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "d.keys()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY034",
+        "question": "Which dictionary method returns key-value pairs as tuples?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "d.items()",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY035",
+        "question": "What does the range(5) function generate?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "Numbers from 0 to 4",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY036",
+        "question": "What does range(2, 8, 2) produce?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "2, 4, 6",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY037",
+        "question": "Which keyword returns a value from a function?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "return",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY038",
+        "question": "What value does a function return if it has no return statement?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "None",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY039",
+        "question": "Which operator checks value equality in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "==",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY040",
+        "question": "Which operator checks logical AND in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "and",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY041",
+        "question": "Which operator checks logical OR in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "or",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY042",
+        "question": "Which operator negates a boolean expression in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "not",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY043",
+        "question": "Which operator tests whether a value is present in a sequence or collection?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "in",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY044",
+        "question": "What does the built-in function int('25') return?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "25 (integer)",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY045",
+        "question": "What does the built-in function sorted([3, 1, 2]) return?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "[1, 2, 3]",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY046",
+        "question": "What does the built-in function max([4, 9, 1, 7]) return?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "9",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY047",
+        "question": "What does the built-in function sum([1, 2, 3, 4]) return?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "10",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY048",
+        "question": "Which keyword is used to import a module in Python?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "import",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY049",
+        "question": "Which statement opens a file safely so it closes automatically after the block?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "with open('data.txt', 'r') as f:",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "PY050",
+        "question": "What is the output of [x * 2 for x in [1, 2, 3]]?",
+        "selected_answer": "Not Answered",
+        "correct_answer": "[2, 4, 6]",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      }
+    ]
+  },
+  {
+    "attempt_id": "QUIZ20260003",
+    "student_id": "STUDENT002",
+    "student_name": "gokul",
+    "staff_name": "vasantha Kumar",
+    "domain": "AutoCAD",
+    "total_questions": 50,
+    "correct_answers": 46,
+    "wrong_answers": 4,
+    "total_marks": 50,
+    "obtained_marks": 46,
+    "percentage": 92,
+    "status": "Pass",
+    "date": "2026-12-02",
+    "quiz_datetime": "2026-12-02 17:05",
+    "submitted_at": "2026-12-02 17:14:14",
+    "time_taken_seconds": 473,
+    "auto_submitted": false,
+    "breakdown": [
+      {
+        "id": "AC001",
+        "question": "Which command creates a straight line segment in AutoCAD?",
+        "selected_answer": "LINE",
+        "correct_answer": "LINE",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC002",
+        "question": "Which keyboard shortcut toggles Object Snap (OSNAP) in AutoCAD?",
+        "selected_answer": "F3",
+        "correct_answer": "F3",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC003",
+        "question": "What does the OFFSET command do?",
+        "selected_answer": "Creates concentric circles, parallel lines, and parallel curves",
+        "correct_answer": "Creates concentric circles, parallel lines, and parallel curves",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC004",
+        "question": "Which keyboard key toggles Ortho mode to restrict cursor movement to horizontal and vertical axes?",
+        "selected_answer": "F8",
+        "correct_answer": "F8",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC005",
+        "question": "What is the default file extension for a standard AutoCAD drawing file?",
+        "selected_answer": ".dwg",
+        "correct_answer": ".dwg",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC006",
+        "question": "Which command trims objects to meet the edges of other objects?",
+        "selected_answer": "TRIM",
+        "correct_answer": "TRIM",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC007",
+        "question": "Which command rounds and fillets the edges of two 2D objects with a specified radius?",
+        "selected_answer": "FILLET",
+        "correct_answer": "FILLET",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC008",
+        "question": "What does the PURGE command accomplish in a drawing?",
+        "selected_answer": "Removes unused named objects such as unreferenced layers and blocks",
+        "correct_answer": "Removes unused named objects such as unreferenced layers and blocks",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC009",
+        "question": "Which command creates multiple copies of objects arranged in a row, column, or circular pattern?",
+        "selected_answer": "ARRAY",
+        "correct_answer": "ARRAY",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC010",
+        "question": "What does the XREF command allow you to do?",
+        "selected_answer": "Attach an external drawing file as a reference",
+        "correct_answer": "Attach an external drawing file as a reference",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC011",
+        "question": "Which command creates a reusable named group of objects within a drawing?",
+        "selected_answer": "BLOCK",
+        "correct_answer": "BLOCK",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC012",
+        "question": "What is the purpose of Polar Tracking in AutoCAD?",
+        "selected_answer": "Displays cursor movement along specified angular increments",
+        "correct_answer": "Displays cursor movement along specified angular increments",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC013",
+        "question": "Which command fills an enclosed area or selected objects with a hatch pattern or solid fill?",
+        "selected_answer": "HATCH",
+        "correct_answer": "HATCH",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC014",
+        "question": "Which command creates a chamfer (beveled corner) between two lines?",
+        "selected_answer": "CHAMFER",
+        "correct_answer": "CHAMFER",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC015",
+        "question": "Which command breaks a compound object such as a block or polyline into its component objects?",
+        "selected_answer": "EXPLODE",
+        "correct_answer": "EXPLODE",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC016",
+        "question": "What does the ZOOM command with the 'E' (Extents) option do?",
+        "selected_answer": "Zooms to display the bounding box of all visible objects",
+        "correct_answer": "Zooms to display the bounding box of all visible objects",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC017",
+        "question": "Which file extension represents an AutoCAD drawing template file?",
+        "selected_answer": ".dwt",
+        "correct_answer": ".dwt",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC018",
+        "question": "Which command creates a connected sequence of line and arc segments treated as a single object?",
+        "selected_answer": "SPLINE",
+        "correct_answer": "PLINE",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "AC019",
+        "question": "What does the MIRROR command do?",
+        "selected_answer": "Flips objects across a specified mirror line",
+        "correct_answer": "Flips objects across a specified mirror line",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC020",
+        "question": "Which command extends objects to meet the edges of other objects?",
+        "selected_answer": "EXTEND",
+        "correct_answer": "EXTEND",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC021",
+        "question": "What does the LAYER command open?",
+        "selected_answer": "Layer Properties Manager",
+        "correct_answer": "Layer Properties Manager",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC022",
+        "question": "Which command creates a circle using center point and radius by default?",
+        "selected_answer": "CIRCLE",
+        "correct_answer": "CIRCLE",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC023",
+        "question": "What does the MATCHPROP (MA) command do?",
+        "selected_answer": "Applies properties of a selected source object to other objects",
+        "correct_answer": "Applies properties of a selected source object to other objects",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC024",
+        "question": "Which command removes duplicate or overlapping lines, arcs, and polylines?",
+        "selected_answer": "OVERKILL",
+        "correct_answer": "OVERKILL",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC025",
+        "question": "Which command checks a drawing for errors and fixes them if possible?",
+        "selected_answer": "REGEN",
+        "correct_answer": "AUDIT",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "AC026",
+        "question": "What does REGEN (RE) do in AutoCAD?",
+        "selected_answer": "Regenerates the entire drawing and recomputes screen coordinates",
+        "correct_answer": "Regenerates the entire drawing and recomputes screen coordinates",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC027",
+        "question": "Which command creates a linear dimension aligned horizontally or vertically?",
+        "selected_answer": "DIMLINEAR",
+        "correct_answer": "DIMLINEAR",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC028",
+        "question": "Which command creates a dimension parallel to the selected object's origin points?",
+        "selected_answer": "DIMORDINATE",
+        "correct_answer": "DIMALIGNED",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "AC029",
+        "question": "What does the SCALE command require after selecting objects?",
+        "selected_answer": "A base point and a scale factor or reference",
+        "correct_answer": "A base point and a scale factor or reference",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC030",
+        "question": "Which command rotates selected objects around a base point?",
+        "selected_answer": "ROTATE",
+        "correct_answer": "ROTATE",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC031",
+        "question": "What does the STRETCH command allow you to do when using a crossing window?",
+        "selected_answer": "Move vertices or endpoints crossing the window while keeping non-crossing geometry fixed",
+        "correct_answer": "Move vertices or endpoints crossing the window while keeping non-crossing geometry fixed",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC032",
+        "question": "Which command creates a smooth curve passing through or near specified points?",
+        "selected_answer": "SPLINE",
+        "correct_answer": "SPLINE",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC033",
+        "question": "What is an infinite line passing through two points called in AutoCAD?",
+        "selected_answer": "XLINE (Construction line)",
+        "correct_answer": "XLINE (Construction line)",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC034",
+        "question": "What is a line that starts at a point and extends infinitely in one direction called?",
+        "selected_answer": "RAY",
+        "correct_answer": "RAY",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC035",
+        "question": "Which command places evenly spaced point objects or blocks along the length or perimeter of an object?",
+        "selected_answer": "DIVIDE",
+        "correct_answer": "DIVIDE",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC036",
+        "question": "Which command places point objects or blocks at measured intervals along an object?",
+        "selected_answer": "MEASURE",
+        "correct_answer": "MEASURE",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC037",
+        "question": "What does the JOIN command do to collinear lines or open arcs?",
+        "selected_answer": "Combines them into a single object if they share endpoints or lie on the same path",
+        "correct_answer": "Combines them into a single object if they share endpoints or lie on the same path",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC038",
+        "question": "Which command creates multiline text with formatting options like columns and paragraph alignment?",
+        "selected_answer": "MTEXT",
+        "correct_answer": "MTEXT",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC039",
+        "question": "Which command defines an attribute tag that stores data inside a block?",
+        "selected_answer": "ATTDEF",
+        "correct_answer": "ATTDEF",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC040",
+        "question": "Which command saves a selected block or objects out to a separate DWG file?",
+        "selected_answer": "WBLOCK",
+        "correct_answer": "WBLOCK",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC041",
+        "question": "What does UCS stand for in AutoCAD?",
+        "selected_answer": "User Coordinate System",
+        "correct_answer": "User Coordinate System",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC042",
+        "question": "Which command resets the User Coordinate System back to the World Coordinate System?",
+        "selected_answer": "UCS followed by World",
+        "correct_answer": "UCS followed by World",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC043",
+        "question": "What does a Layout Viewport in paper space allow you to do?",
+        "selected_answer": "Display a scaled view of model space on a sheet",
+        "correct_answer": "Display a scaled view of model space on a sheet",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC044",
+        "question": "Which command opens the Plot / Print dialog box?",
+        "selected_answer": "PAGESETUP",
+        "correct_answer": "PLOT",
+        "is_correct": false,
+        "marks": 1,
+        "awarded_marks": 0
+      },
+      {
+        "id": "AC045",
+        "question": "Which keyboard shortcut toggles Grid display in AutoCAD?",
+        "selected_answer": "F7",
+        "correct_answer": "F7",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC046",
+        "question": "Which keyboard shortcut toggles Snap mode on or off?",
+        "selected_answer": "F9",
+        "correct_answer": "F9",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC047",
+        "question": "What does the DIST command measure?",
+        "selected_answer": "Distance and angle between two points",
+        "correct_answer": "Distance and angle between two points",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC048",
+        "question": "Which command calculates the area and perimeter of selected objects or specified points?",
+        "selected_answer": "AREA",
+        "correct_answer": "AREA",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC049",
+        "question": "What does the ALIGN command do in 2D or 3D?",
+        "selected_answer": "Moves, rotates, and optionally scales objects to align source points with destination points",
+        "correct_answer": "Moves, rotates, and optionally scales objects to align source points with destination points",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      },
+      {
+        "id": "AC050",
+        "question": "Which file format is commonly used for data exchange between AutoCAD and other CAD programs?",
+        "selected_answer": ".dxf",
+        "correct_answer": ".dxf",
+        "is_correct": true,
+        "marks": 1,
+        "awarded_marks": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+{% block title %}Student Records | Smart Quiz Management System{% endblock %}
+
+{% block content %}
+<div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4">
+  <div>
+    <h2 class="fw-bold mb-1">Student Quiz Records</h2>
+    <p class="text-secondary mb-0">
+      Search, filter, inspect individual scorecards, and export records to CSV.
+    </p>
+  </div>
+  <div class="d-flex flex-wrap gap-2">
+    <a href="{{ url_for('staff_dashboard') }}" class="btn btn-light-blue">
+      <i class="bi bi-speedometer2 me-1"></i>Dashboard Overview
+    </a>
+    <a
+      href="{{ url_for('export_csv', q=filters.q, staff_name=filters.staff_name, domain=filters.domain, date=filters.date) }}"
+      class="btn btn-success"
+    >
+      <i class="bi bi-download me-1"></i>Export Filtered CSV
+    </a>
+  </div>
+</div>
+
+<!-- Filter Panel -->
+<div class="card-edu mb-4 overflow-hidden">
+  <div class="card-edu-header d-flex justify-content-between align-items-center">
+    <span><i class="bi bi-search me-2"></i>Filter Records</span>
+    <span class="small text-secondary">
+      Filtered Students: <strong>{{ filtered_stats.total_attempts }}</strong> &bull;
+      Average Marks: <strong>{{ filtered_stats.average_marks }}</strong>
+    </span>
+  </div>
+  <div class="p-4">
+    <form method="GET" action="{{ url_for('student_records') }}" class="row g-3 align-items-end">
+      <div class="col-md-3">
+        <label class="form-label small fw-semibold">Student Name or ID</label>
+        <input
+          type="text"
+          name="q"
+          class="form-control"
+          placeholder="Search name, ID, attempt..."
+          value="{{ filters.q }}"
+        />
+      </div>
+      <div class="col-md-3">
+        <label class="form-label small fw-semibold">Staff Name</label>
+        <select name="staff_name" class="form-select">
+          <option value="">All Staff</option>
+          {% for sname in staff_names %}
+          <option value="{{ sname }}" {% if filters.staff_name == sname %}selected{% endif %}>
+            {{ sname }}
+          </option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="col-md-2">
+        <label class="form-label small fw-semibold">Domain</label>
+        <select name="domain" class="form-select">
+          <option value="">All Domains</option>
+          {% for dom in domains %}
+          <option value="{{ dom }}" {% if filters.domain == dom %}selected{% endif %}>
+            {{ dom }}
+          </option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="col-md-2">
+        <label class="form-label small fw-semibold">Quiz Date</label>
+        <input type="date" name="date" class="form-control" value="{{ filters.date }}" />
+      </div>
+      <div class="col-md-2 d-flex gap-2">
+        <button type="submit" class="btn btn-navy w-100">Apply</button>
+        <a href="{{ url_for('student_records') }}" class="btn btn-light-blue">Clear</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Full Table -->
+<div class="card-edu overflow-hidden">
+  <div class="table-responsive">
+    <table class="table table-hover table-navy align-middle mb-0">
+      <thead>
+        <tr>
+          <th>Attempt ID</th>
+          <th>Student ID</th>
+          <th>Student Name</th>
+          <th>Staff Name</th>
+          <th>Domain</th>
+          <th>Correct / Wrong</th>
+          <th>Marks</th>
+          <th>Percentage</th>
+          <th>Status</th>
+          <th>Submitted At</th>
+          <th class="text-end">Result</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in results %}
+        <tr>
+          <td class="fw-semibold">{{ r.attempt_id }}</td>
+          <td>{{ r.student_id }}</td>
+          <td>{{ r.student_name }}</td>
+          <td>{{ r.staff_name }}</td>
+          <td><span class="badge bg-primary-subtle text-primary-emphasis">{{ r.domain }}</span></td>
+          <td>
+            <span class="text-success fw-semibold">{{ r.correct_answers }}</span> /
+            <span class="text-danger fw-semibold">{{ r.wrong_answers }}</span>
+          </td>
+          <td>{{ r.obtained_marks }} / {{ r.total_marks }}</td>
+          <td class="fw-semibold">{{ r.percentage }}%</td>
+          <td>
+            {% if r.status == 'Pass' %}
+            <span class="badge-pass small">Pass</span>
+            {% else %}
+            <span class="badge-fail small">Fail</span>
+            {% endif %}
+          </td>
+          <td class="small text-nowrap">{{ r.submitted_at }}</td>
+          <td class="text-end text-nowrap">
+            <a
+              href="{{ url_for('view_result', attempt_id=r.attempt_id, **{'from': 'staff'}) }}"
+              class="btn btn-sm btn-navy"
+            >
+              <i class="bi bi-file-text me-1"></i>Details
+            </a>
+            <a
+              href="{{ url_for('download_result_pdf', attempt_id=r.attempt_id) }}"
+              class="btn btn-sm btn-light-blue"
+              title="Download PDF"
+            >
+              <i class="bi bi-file-earmark-pdf"></i>
+            </a>
+          </td>
+        </tr>
+        {% else %}
+        <tr>
+          <td colspan="11" class="text-center py-5 text-secondary">
+            <i class="bi bi-search fs-2 d-block mb-2"></i>
+            No matching student records found.
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

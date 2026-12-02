@@ -1,0 +1,58 @@
+[
+  {
+    "staff_id": "STF001",
+    "username": "admin",
+    "name": "Admin",
+    "department": "Administration",
+    "password_hash": "scrypt:32768:8:1$zMcIWHKd40SYTi1F$1767e6bdc844dc9924664e1c41dfd6f7109e37aa7f48d93afed9ff1aad13883d1cdd38eb9021fd55e15dbbde169946861633f0180e678c7e0f2d290e80224557"
+  },
+  {
+    "staff_id": "STF002",
+    "username": "vasntha",
+    "name": "vasantha Kumar",
+    "department": "Mechanical",
+    "password_hash": "scrypt:32768:8:1$RyEtth1ut1sFtl25$7a9d21ff5e3a146c5a995487954ee1a3c413840aecb20fa500bbd649942e916a5acbcaa10ae0340fafe770dc47c383f356492bb2dd275deaa9a5e2af0bd9d543"
+  },
+  {
+    "staff_id": "STF003",
+    "username": "kaviya",
+    "name": "Kaviya",
+    "department": "Mechanical",
+    "password_hash": "scrypt:32768:8:1$btWxUjK45jspkZwz$6caa1592f3c808e09af703ab36c48728ee83bf17473f8bc4bf19f691851ab758b843d3f7e4882e377f95131bbb8729f5a3b7c7b8d5ff5010a4caec8afccd60aa"
+  },
+  {
+    "staff_id": "STF004",
+    "username": "gokul",
+    "name": "Gokul",
+    "department": "Mechanical",
+    "password_hash": "scrypt:32768:8:1$AMpm3tacszB3WduP$5dcca3c4e2fc841b50a9890f4f99b850309de83499c95be707b5e04d6e04d9d1e175f94961f868ebbcea5e7aa55e1b2c69da17dad6d1330dae187ddf127cb43b"
+  },
+  {
+    "staff_id": "STF005",
+    "username": "mohamed harun",
+    "name": "Harun",
+    "department": "Electrical",
+    "password_hash": "scrypt:32768:8:1$AMpm3tacszB3WduP$5dcca3c4e2fc841b50a9890f4f99b850309de83499c95be707b5e04d6e04d9d1e175f94961f868ebbcea5e7aa55e1b2c69da17dad6d1330dae187ddf127cb43b"
+  },
+  {
+    "staff_id": "STF006",
+    "username": "aishwarya",
+    "name": "Aishwarya",
+    "department": "IT",
+    "password_hash": "scrypt:32768:8:1$AMpm3tacszB3WduP$5dcca3c4e2fc841b50a9890f4f99b850309de83499c95be707b5e04d6e04d9d1e175f94961f868ebbcea5e7aa55e1b2c69da17dad6d1330dae187ddf127cb43b"
+  },
+  {
+    "staff_id": "STF007",
+    "username": "lakshmi",
+    "name": "Lakshmi",
+    "department": "Civil",
+    "password_hash": "scrypt:32768:8:1$AMpm3tacszB3WduP$5dcca3c4e2fc841b50a9890f4f99b850309de83499c95be707b5e04d6e04d9d1e175f94961f868ebbcea5e7aa55e1b2c69da17dad6d1330dae187ddf127cb43b"
+  },
+  {
+    "staff_id": "STF008",
+    "username": "meenakshi",
+    "name": "Meenakshi",
+    "department": "Civil",
+    "password_hash": "scrypt:32768:8:1$AMpm3tacszB3WduP$5dcca3c4e2fc841b50a9890f4f99b850309de83499c95be707b5e04d6e04d9d1e175f94961f868ebbcea5e7aa55e1b2c69da17dad6d1330dae187ddf127cb43b"
+  }
+]
